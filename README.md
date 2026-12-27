@@ -9,6 +9,8 @@
 
 ---
 
+Send Mixer follows the selected LUNA bus or folder and displays every incoming send, with compact rotary controls and linked multi-send editing.
+
 ## Features
 
 - Follow the selected bus or folder automatically in LUNA.
